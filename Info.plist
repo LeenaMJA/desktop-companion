@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>Desktop Companion</string>
+    <key>CFBundleExecutable</key>
+    <string>DesktopCompanion</string>
+    <key>CFBundleIconFile</key>
+    <string>Companion.icns</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.desktop-companion.shareable</string>
+    <key>CFBundleName</key>
+    <string>Desktop Companion</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.1</string>
+    <key>CFBundleVersion</key>
+    <string>2</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Records when you start voice input so macOS can turn your speech into an editable draft.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Turns your speech into an editable draft on this Mac.</string>
+</dict>
+</plist>

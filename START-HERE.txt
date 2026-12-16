@@ -1,0 +1,88 @@
+Desktop Companion
+
+1. Install on your Mac
+
+Unzip the download and drag Desktop Companion.app into Applications or your
+personal ~/Applications folder. Open the app, pick a name in Settings, and
+click Save name. Click or drag the floating character to open chat or move it.
+
+The included app works on Apple silicon and Intel Macs with macOS 14 or later.
+It is ad-hoc signed and has no Apple notarization. If macOS blocks your copy,
+read Apple's instructions for opening a trusted app or build the included
+source locally with the Claude prompt.
+https://support.apple.com/en-us/102445
+
+If you already have Desktop Companion, quit it before replacing the app.
+Review the microphone and Accessibility permissions for the new copy if
+macOS asks again.
+
+2. Connect Claude and ChatGPT
+
+In Settings, create and enter your own API keys. Click Save and Check connection
+for each one. The app keeps the keys in macOS Keychain. Choose the provider
+from the menu in chat. Changing provider starts a new conversation.
+
+Claude API keys
+https://platform.claude.com/docs/en/get-api-key
+
+OpenAI API keys
+https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key
+
+The two APIs have their own billing and usage limits. A Claude or ChatGPT
+subscription is separate from API billing.
+https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan
+https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform
+
+3. Choose your Obsidian vault and folders
+
+In Settings, click Choose Obsidian vault and select the same folder you opened
+as a vault in Obsidian. Use Add folder for other local files. Obsidian picks up
+saved changes to its Markdown notes.
+https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata
+
+In chat, tick Use selected folders for this message before asking the selected
+model to read or edit a file. The model can receive filenames and contents it
+reads. You get a preview and an Approve and save button for every write. The app
+can read, create, or edit UTF-8 files up to 96 KiB in existing folders you choose.
+
+Try in a test vault or folder with both providers
+
+Create a new file called Companion Test.md with the line "Setup works."
+
+Approve the preview, then open the file in Obsidian or Finder to check it.
+
+4. Talk to it
+
+Click Talk and grant Microphone and Speech Recognition access when macOS
+asks. Speak, then click Stop listening. Review the draft and click Send.
+Turn on Speak replies aloud in Settings for voice replies. Recognition uses
+macOS on-device speech. You can also type or use Mac Dictation.
+
+5. Use Mac apps from chat
+
+For reading or interacting with other app windows, go to Settings and click
+Enable Accessibility. In System Settings → Privacy & Security → Accessibility,
+turn on Desktop Companion. If it is missing, use the plus button to add the
+installed copy. Return to the companion and click Check access if needed.
+https://support.apple.com/guide/mac-help/mh43185/mac
+
+In chat, tick Use Mac apps for this message. Ask to open an app by name,
+open a browser to a specific address, or do something in an open app.
+For example, “Open Calculator and press 7.” The companion shows the app
+before opening or inspecting it, and shows the exact control and proposed
+text before a click or edit. Click Show app in a review to see the window.
+The checkbox resets when you send a message.
+
+On a website or in a Mac app, you can ask it to fill available text fields
+and press Send or Submit. Review the target window, the destination when
+shown, and any visible fields before you approve. After a click, check the
+app or site for a confirmation. Accessibility support varies by app and
+page, and some controls and sensitive fields need to be handled by you.
+To work directly with Desktop files, add Desktop through Add folder.
+
+6. Set it up with Claude
+
+Open the extracted folder in Claude Code on your Mac and paste the contents
+of Claude-Setup-Prompt.txt. If you're using a text-only Claude chat, the same
+prompt requests step-by-step guidance.
+https://code.claude.com/docs/en/overview

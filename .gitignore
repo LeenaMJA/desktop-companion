@@ -1,0 +1,26 @@
+.DS_Store
+.build/
+.swift-cache/
+DerivedData/
+*.app/
+*.dSYM/
+*.dmg
+*.zip
+*.log
+*.xcuserstate
+xcuserdata/
+
+# Local settings, keys, and runtime data
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.mobileprovision
+*.keychain
+*.keychain-db
+credentials.json
+secrets.json
+settings.local.json
+transcripts/

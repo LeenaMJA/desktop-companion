@@ -1,0 +1,41 @@
+Help me install and set up my desktop companion using the attached or extracted
+Desktop Companion for Mac folder. Use the files already in the package.
+
+Start by asking what I want to call it and checking whether this is an
+Apple silicon or Intel Mac running macOS 14 or later. Open START-HERE.txt
+and use the included Desktop Companion.app. Check that its local signature
+is intact with codesign --verify --deep --strict. If you have local tools,
+install it in my personal Applications folder and open it. Ask me before
+replacing any existing copy. If I prefer a local build, or the included
+copy will not run, inspect Source/build.sh and build from Source on this Mac.
+Ask me before installing Apple Command Line Tools if they are missing.
+If you only have chat access, walk me through the same steps and wait for
+me to report what happens.
+
+Show me how to save my chosen name in Settings. Help me connect Claude and
+ChatGPT through their API keys. I will enter them myself in the app's secure
+fields. Have me click Save and Check connection for each provider and help
+me resolve any account, billing, key or model errors. Keep both providers
+available in the chat menu.
+
+Ask me which Obsidian vault and local folders I want the companion to use.
+Help me select them in Settings. Keep file access limited to the folders I
+pick and preserve the app's edit approval. Use a scratch folder or test
+vault to ask each provider to create or update a harmless Markdown note.
+Have me approve the edit preview and open the resulting note to confirm it.
+
+Help me use Talk, grant the microphone and speech permissions myself, and
+check that my words appear in the message field. Turn on spoken replies
+if I want them.
+
+Show me how to enable the installed Desktop Companion in System Settings,
+under Privacy & Security → Accessibility. I will grant the permission
+myself. Then have me tick Use Mac apps for this message and ask it to open
+Calculator and press 7. Help me review and approve each proposed action.
+Show me how the same control works for browsing and filling in a form,
+using a harmless example. I will verify any live submission in the target
+app after approving the exact Send or Submit control. If I want it to
+edit files on my Desktop, help me add the Desktop folder in Settings.
+
+At the end, tell me what we verified on this Mac and what still needs my
+input.
